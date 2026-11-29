@@ -2,7 +2,7 @@ name: CourseHub CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, week06-docker-ci]
   pull_request:
 
 permissions:
@@ -40,7 +40,7 @@ jobs:
       - name: Install frontend dependencies
         run: npm ci
       - name: Test frontend
-        run: npm test 
+        run: npm test
       - name: Build frontend
         run: npm run build
 
